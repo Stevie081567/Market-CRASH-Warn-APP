@@ -4,8 +4,8 @@
   "red_count": 1,
   "yellow_count": 6,
   "error_count": 1,
-  "last_updated": "2026-11-28T02:57:23.358487",
-  "last_updated_full": "2026-11-28T02:57:23.095654",
+  "last_updated": "2026-11-28T21:27:59.976146",
+  "last_updated_full": "2026-11-28T21:27:59.727621",
   "indicators": [
     {
       "name": "VIX Fear Index",
@@ -51,7 +51,7 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 2.970011942344906,
+      "value": 2.972692009346581,
       "status": "green",
       "score": 0,
       "message": "\u00d8 +3.0% \u2014 S&P: +2.5% | Nasdaq: +4.1% | Dow: +2.2%"
@@ -72,7 +72,7 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 95.29519653320312,
+      "value": 95.30000305175781,
       "status": "green",
       "score": 0,
       "message": "MOVE=95.3 \u2014 Bond market calm"
@@ -93,11 +93,6 @@
     }
   ],
   "history": [
-    {
-      "time": "18:54",
-      "score": 5,
-      "status": "yellow"
-    },
     {
       "time": "21:34",
       "score": 11,
@@ -190,6 +185,11 @@
     },
     {
       "time": "02:57",
+      "score": 8,
+      "status": "red"
+    },
+    {
+      "time": "21:27",
       "score": 8,
       "status": "red"
     }
