@@ -3,44 +3,44 @@
   "score": 8,
   "red_count": 1,
   "yellow_count": 6,
-  "error_count": 1,
-  "last_updated": "2026-11-28T21:27:59.976146",
-  "last_updated_full": "2026-11-28T21:27:59.727621",
+  "error_count": 2,
+  "last_updated": "2026-12-01T00:52:34.411827",
+  "last_updated_full": "2026-12-01T00:52:34.244207",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 23.809999465942383,
+      "value": 21.93000030517578,
       "status": "yellow",
       "score": 1,
-      "message": "VIX=23.8 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
+      "message": "VIX=21.9 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
     },
     {
       "name": "S&P 500",
-      "value": 7304.10009765625,
+      "value": 7338.35009765625,
       "status": "yellow",
       "score": 1,
-      "message": "SPX=7304 | Intraday +0.6% | ATH-Abstand -6.9% \ud83d\udfe1"
+      "message": "SPX=7338 | Intraday +0.1% | ATH-Abstand -6.5% \ud83d\udfe1"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 24.8857142857143,
+      "value": 29.0857142857143,
       "status": "yellow",
       "score": 1,
-      "message": "F&G=25 (extreme fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-11-27, 7T-\u00d8)"
+      "message": "F&G=29 (fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-11-30, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 107.11000061035156,
+      "value": 100.58000183105469,
       "status": "yellow",
       "score": 1,
-      "message": "VVIX=107.1 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
+      "message": "VVIX=100.6 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
-      "value": 0.23999999999999932,
+      "value": 0.25,
       "status": "yellow",
       "score": 1,
-      "message": "Spread=+0.24% \u2014 flache Kurve (10Y=4.85% / 2Y=4.61%)"
+      "message": "Spread=+0.25% \u2014 flache Kurve (10Y=4.94% / 2Y=4.69%)"
     },
     {
       "name": "Put/Call Ratio",
@@ -51,17 +51,17 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 2.972692009346581,
+      "value": 0.3885044405500809,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +3.0% \u2014 S&P: +2.5% | Nasdaq: +4.1% | Dow: +2.2%"
+      "message": "\u00d8 +0.4% \u2014 S&P: +0.4% | Nasdaq: +0.8% | Dow: +0.0%"
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": 1.2242769357936787,
-      "status": "green",
+      "value": null,
+      "status": "error",
       "score": 0,
-      "message": "\u00d8 +1.2% \u2014 CAC 40: +0.6% | ASX 200: +0.8% | FTSE 100: +0.8%"
+      "message": "Keine globalen Marktdaten verf\u00fcgbar"
     },
     {
       "name": "Buffett Indicator",
@@ -72,32 +72,27 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 95.30000305175781,
+      "value": 94.3667984008789,
       "status": "green",
       "score": 0,
-      "message": "MOVE=95.3 \u2014 Bond market calm"
+      "message": "MOVE=94.4 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
-      "value": 145.89999389648438,
+      "value": 148.4600067138672,
       "status": "yellow",
       "score": 1,
-      "message": "SKEW=145.9 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
+      "message": "SKEW=148.5 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.5925445058193124,
+      "value": 0.7517438851671066,
       "status": "green",
       "score": 0,
-      "message": "Vol=42M (0.6x avg) \u2014 Normal | SQQQ -7.7%"
+      "message": "Vol=52M (0.8x avg) \u2014 Normal | SQQQ -3.3%"
     }
   ],
   "history": [
-    {
-      "time": "21:34",
-      "score": 11,
-      "status": "red"
-    },
     {
       "time": "04:10",
       "score": 11,
@@ -190,6 +185,11 @@
     },
     {
       "time": "21:27",
+      "score": 8,
+      "status": "red"
+    },
+    {
+      "time": "00:52",
       "score": 8,
       "status": "red"
     }
