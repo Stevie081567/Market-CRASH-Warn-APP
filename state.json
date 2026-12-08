@@ -1,46 +1,46 @@
 {
   "status": "red",
   "score": 10,
-  "red_count": 3,
-  "yellow_count": 4,
-  "error_count": 1,
-  "last_updated": "2026-12-05T21:39:33.146303",
-  "last_updated_full": "2026-12-05T21:39:32.883216",
+  "red_count": 2,
+  "yellow_count": 6,
+  "error_count": 2,
+  "last_updated": "2026-12-08T01:08:01.606964",
+  "last_updated_full": "2026-12-08T01:08:01.328202",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 21.649999618530273,
+      "value": 23.260000228881836,
       "status": "yellow",
       "score": 1,
-      "message": "VIX=21.6 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
+      "message": "VIX=23.3 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
     },
     {
       "name": "S&P 500",
-      "value": 7297.06982421875,
+      "value": 7222.56982421875,
       "status": "yellow",
       "score": 1,
-      "message": "SPX=7297 | Intraday -0.7% | ATH-Abstand -7.0% \ud83d\udfe1"
+      "message": "SPX=7223 | Intraday -0.5% | ATH-Abstand -7.9% \ud83d\udfe1"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 39.8571428571429,
-      "status": "green",
-      "score": 0,
-      "message": "F&G=40 (fear) (Stand: 2026-12-04, 7T-\u00d8)"
+      "value": 31.9714285714286,
+      "status": "yellow",
+      "score": 1,
+      "message": "F&G=32 (fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-12-07, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 101.38999938964844,
+      "value": 106.01000213623047,
       "status": "yellow",
       "score": 1,
-      "message": "VVIX=101.4 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
+      "message": "VVIX=106.0 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
       "value": 0.21999999999999975,
       "status": "yellow",
       "score": 1,
-      "message": "Spread=+0.22% \u2014 flache Kurve (10Y=5.08% / 2Y=4.86%)"
+      "message": "Spread=+0.22% \u2014 flache Kurve (10Y=5.01% / 2Y=4.79%)"
     },
     {
       "name": "Put/Call Ratio",
@@ -51,17 +51,17 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": -1.6303877755865936,
+      "value": -1.580303759871047,
       "status": "red",
       "score": 2,
-      "message": "\u00d8 -1.6% \ud83d\udd34 \u2014 S&P: -1.5% | Nasdaq: -2.6% | Dow: -0.8%"
+      "message": "\u00d8 -1.6% \ud83d\udd34 \u2014 S&P: -1.5% | Nasdaq: -2.3% | Dow: -1.0%"
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": -0.44330000673628434,
-      "status": "green",
+      "value": null,
+      "status": "error",
       "score": 0,
-      "message": "\u00d8 -0.4% \u2014 Nikkei 225: -2.7% | Hang Seng: -1.2% | Euro Stoxx 50: -0.3%"
+      "message": "Keine globalen Marktdaten verf\u00fcgbar"
     },
     {
       "name": "Buffett Indicator",
@@ -72,32 +72,27 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 90.43000030517578,
+      "value": 94.24729919433594,
       "status": "green",
       "score": 0,
-      "message": "MOVE=90.4 \u2014 Bond market calm"
+      "message": "MOVE=94.2 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
-      "value": 152.22999572753906,
-      "status": "red",
-      "score": 2,
-      "message": "SKEW=152.2 \ud83d\udd34 \u2014 High black swan risk (threshold: 150.0)"
+      "value": 146.92999267578125,
+      "status": "yellow",
+      "score": 1,
+      "message": "SKEW=146.9 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.9260267773067765,
+      "value": 0.8120013370992458,
       "status": "green",
       "score": 0,
-      "message": "Vol=64M (0.9x avg) \u2014 Normal | SQQQ +8.1%"
+      "message": "Vol=54M (0.8x avg) \u2014 Normal | SQQQ +nan%"
     }
   ],
   "history": [
-    {
-      "time": "01:36",
-      "score": 12,
-      "status": "red"
-    },
     {
       "time": "19:31",
       "score": 16,
@@ -190,6 +185,11 @@
     },
     {
       "time": "21:39",
+      "score": 10,
+      "status": "red"
+    },
+    {
+      "time": "01:08",
       "score": 10,
       "status": "red"
     }
