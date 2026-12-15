@@ -1,46 +1,46 @@
 {
   "status": "red",
   "score": 9,
-  "red_count": 1,
-  "yellow_count": 7,
+  "red_count": 2,
+  "yellow_count": 5,
   "error_count": 1,
-  "last_updated": "2026-12-13T05:26:43.898250",
-  "last_updated_full": "2026-12-13T05:26:43.658217",
+  "last_updated": "2026-12-15T09:22:26.774032",
+  "last_updated_full": "2026-12-15T09:22:26.503242",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 23.25,
+      "value": 23.610000610351562,
       "status": "yellow",
       "score": 1,
-      "message": "VIX=23.2 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
+      "message": "VIX=23.6 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
     },
     {
       "name": "S&P 500",
-      "value": 7065.27001953125,
-      "status": "yellow",
-      "score": 1,
-      "message": "SPX=7065 | Intraday +0.4% | ATH-Abstand -9.9% \ud83d\udfe1"
+      "value": 6984.490234375,
+      "status": "red",
+      "score": 2,
+      "message": "SPX=6984 | Intraday -1.4% | ATH-Abstand -11.0% \ud83d\udd34"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 24.4571428571429,
+      "value": 23.9428571428571,
       "status": "yellow",
       "score": 1,
-      "message": "F&G=24 (extreme fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-12-11, 7T-\u00d8)"
+      "message": "F&G=24 (extreme fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-12-15, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 106.68000030517578,
+      "value": 105.61000061035156,
       "status": "yellow",
       "score": 1,
-      "message": "VVIX=106.7 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
+      "message": "VVIX=105.6 \ud83d\udfe1 \u2014 Elevated uncertainty (threshold: 100.0)"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
-      "value": 0.14999999999999947,
+      "value": 0.13999999999999968,
       "status": "yellow",
       "score": 1,
-      "message": "Spread=+0.15% \u2014 flache Kurve (10Y=4.93% / 2Y=4.78%)"
+      "message": "Spread=+0.14% \u2014 flache Kurve (10Y=4.88% / 2Y=4.74%)"
     },
     {
       "name": "Put/Call Ratio",
@@ -51,53 +51,48 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 0.7908735249938988,
+      "value": -0.34005975239819025,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +0.8% \u2014 S&P: +0.6% | Nasdaq: +1.9% | Dow: -0.1%"
+      "message": "\u00d8 -0.3% \u2014 S&P: -0.4% | Nasdaq: -0.4% | Dow: -0.3%"
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": -1.4449343520623474,
-      "status": "yellow",
-      "score": 1,
-      "message": "\u00d8 -1.4% \ud83d\udfe1 | Schlimmste: Nikkei 225: -3.8% | ASX 200: -2.4% | DAX: -1.1%"
+      "value": -0.4013003470370691,
+      "status": "green",
+      "score": 0,
+      "message": "\u00d8 -0.4% \u2014 Hang Seng: -0.9% | Nikkei 225: -0.8% | ASX 200: -0.3%"
     },
     {
       "name": "Buffett Indicator",
-      "value": 213.76561874030116,
+      "value": 211.43124219378734,
       "status": "red",
       "score": 2,
-      "message": "214% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
+      "message": "211% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 87.58999633789062,
+      "value": 92.36000061035156,
       "status": "green",
       "score": 0,
-      "message": "MOVE=87.6 \u2014 Bond market calm"
+      "message": "MOVE=92.4 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
-      "value": 140.9199981689453,
+      "value": 143.61000061035156,
       "status": "yellow",
       "score": 1,
-      "message": "SKEW=140.9 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
+      "message": "SKEW=143.6 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 1.1367655722833387,
+      "value": 0.874814173386374,
       "status": "green",
       "score": 0,
-      "message": "Vol=75M (1.1x avg) \u2014 Normal | SQQQ -3.5%"
+      "message": "Vol=58M (0.9x avg) \u2014 Normal | SQQQ +4.0%"
     }
   ],
   "history": [
-    {
-      "time": "20:58",
-      "score": 8,
-      "status": "red"
-    },
     {
       "time": "03:24",
       "score": 9,
@@ -190,6 +185,11 @@
     },
     {
       "time": "05:26",
+      "score": 9,
+      "status": "red"
+    },
+    {
+      "time": "09:22",
       "score": 9,
       "status": "red"
     }
