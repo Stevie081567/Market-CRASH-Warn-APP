@@ -1,46 +1,46 @@
 {
-  "status": "red",
-  "score": 6,
+  "status": "yellow",
+  "score": 5,
   "red_count": 1,
-  "yellow_count": 4,
-  "error_count": 1,
-  "last_updated": "2026-12-17T17:34:15.173122",
-  "last_updated_full": "2026-12-17T17:34:14.856933",
+  "yellow_count": 3,
+  "error_count": 2,
+  "last_updated": "2026-12-17T21:30:17.676218",
+  "last_updated_full": "2026-12-17T21:30:17.465047",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 20.8700008392334,
+      "value": 20.389999389648438,
       "status": "yellow",
       "score": 1,
-      "message": "VIX=20.9 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
+      "message": "VIX=20.4 \u2014 erh\u00f6hte Volatilit\u00e4t (Schwelle: 20.0)"
     },
     {
       "name": "S&P 500",
-      "value": 7168.7099609375,
+      "value": 7198.0400390625,
       "status": "yellow",
       "score": 1,
-      "message": "SPX=7169 | Intraday +1.6% | ATH-Abstand -8.6% \ud83d\udfe1"
+      "message": "SPX=7198 | Intraday +2.0% | ATH-Abstand -8.2% \ud83d\udfe1"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 31.4285714285714,
+      "value": 32.0,
       "status": "yellow",
       "score": 1,
-      "message": "F&G=31 (fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-12-17, 7T-\u00d8)"
+      "message": "F&G=32 (fear) \u2014 Angst im Markt \ud83d\udfe1 (Stand: 2026-12-17, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 92.18000030517578,
+      "value": 91.80999755859375,
       "status": "green",
       "score": 0,
-      "message": "VVIX=92.2 \u2014 Normal vol regime"
+      "message": "VVIX=91.8 \u2014 Normal vol regime"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
-      "value": 0.16999999999999993,
-      "status": "yellow",
-      "score": 1,
-      "message": "Spread=+0.17% \u2014 flache Kurve (10Y=4.84% / 2Y=4.67%)"
+      "value": null,
+      "status": "error",
+      "score": 0,
+      "message": "Datenfehler: 502 Server Error: Bad Gateway for url: https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&api_key=bf7b46f4db20553710c214f3499e6416&file_type=json&sort_order=desc&limit=5&observation_end=9999-12-31"
     },
     {
       "name": "Put/Call Ratio",
@@ -51,10 +51,10 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 3.7943683331553983,
+      "value": 2.8763406943570793,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +3.8% \u2014 S&P: +3.8% | Nasdaq: +5.2% | Dow: +2.4%"
+      "message": "\u00d8 +2.9% \u2014 S&P: +2.9% | Nasdaq: +3.7% | Dow: +2.0%"
     },
     {
       "name": "Globale M\u00e4rkte",
@@ -72,10 +72,10 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 86.63690185546875,
+      "value": 86.67160034179688,
       "status": "green",
       "score": 0,
-      "message": "MOVE=86.6 \u2014 Bond market calm"
+      "message": "MOVE=86.7 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
@@ -86,18 +86,13 @@
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.6124996875783634,
+      "value": 0.9134805354272868,
       "status": "green",
       "score": 0,
-      "message": "Vol=41M (0.6x avg) \u2014 Normal | SQQQ -11.6%"
+      "message": "Vol=61M (0.9x avg) \u2014 Normal | SQQQ -13.2%"
     }
   ],
   "history": [
-    {
-      "time": "02:57",
-      "score": 8,
-      "status": "red"
-    },
     {
       "time": "21:27",
       "score": 8,
@@ -192,8 +187,13 @@
       "time": "17:34",
       "score": 6,
       "status": "red"
+    },
+    {
+      "time": "21:30",
+      "score": 5,
+      "status": "yellow"
     }
   ],
-  "last_status": "red",
-  "yellow_streak": 0
+  "last_status": "yellow",
+  "yellow_streak": 1
 }
