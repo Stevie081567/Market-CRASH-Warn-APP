@@ -4,36 +4,36 @@
   "red_count": 1,
   "yellow_count": 3,
   "error_count": 1,
-  "last_updated": "2026-12-18T17:18:32.706022",
-  "last_updated_full": "2026-12-18T17:18:32.535164",
+  "last_updated": "2026-12-18T21:15:36.373305",
+  "last_updated_full": "2026-12-18T21:15:36.152039",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 18.020000457763672,
+      "value": 17.219999313354492,
       "status": "green",
       "score": 0,
-      "message": "VIX=18.0 \u2014 normal"
+      "message": "VIX=17.2 \u2014 normal"
     },
     {
       "name": "S&P 500",
-      "value": 7310.72021484375,
+      "value": 7302.83984375,
       "status": "yellow",
       "score": 1,
-      "message": "SPX=7311 | Intraday +1.5% | ATH-Abstand -6.8% \ud83d\udfe1"
+      "message": "SPX=7303 | Intraday +1.4% | ATH-Abstand -6.9% \ud83d\udfe1"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 40.6857142857143,
+      "value": 40.3428571428571,
       "status": "green",
       "score": 0,
-      "message": "F&G=41 (fear) (Stand: 2026-12-18, 7T-\u00d8)"
+      "message": "F&G=40 (fear) (Stand: 2026-12-18, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 90.38999938964844,
+      "value": 87.6500015258789,
       "status": "green",
       "score": 0,
-      "message": "VVIX=90.4 \u2014 Normal vol regime"
+      "message": "VVIX=87.7 \u2014 Normal vol regime"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
@@ -51,10 +51,10 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 2.305786787424308,
+      "value": 1.5803058779011894,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +2.3% \u2014 S&P: +2.3% | Nasdaq: +2.4% | Dow: +2.2%"
+      "message": "\u00d8 +1.6% \u2014 S&P: +1.6% | Nasdaq: +1.7% | Dow: +1.4%"
     },
     {
       "name": "Globale M\u00e4rkte",
@@ -72,10 +72,10 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 88.19080352783203,
+      "value": 87.03890228271484,
       "status": "green",
       "score": 0,
-      "message": "MOVE=88.2 \u2014 Bond market calm"
+      "message": "MOVE=87.0 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
@@ -86,18 +86,13 @@
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.49040008450097583,
+      "value": 0.7414567392614598,
       "status": "green",
       "score": 0,
-      "message": "Vol=33M (0.5x avg) \u2014 Normal | SQQQ -3.8%"
+      "message": "Vol=50M (0.7x avg) \u2014 Normal | SQQQ -4.6%"
     }
   ],
   "history": [
-    {
-      "time": "09:59",
-      "score": 7,
-      "status": "red"
-    },
     {
       "time": "14:21",
       "score": 8,
@@ -190,6 +185,11 @@
     },
     {
       "time": "17:18",
+      "score": 5,
+      "status": "yellow"
+    },
+    {
+      "time": "21:15",
       "score": 5,
       "status": "yellow"
     }
