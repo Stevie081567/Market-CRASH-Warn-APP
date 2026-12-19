@@ -4,8 +4,8 @@
   "red_count": 1,
   "yellow_count": 3,
   "error_count": 1,
-  "last_updated": "2026-12-19T00:47:02.357267",
-  "last_updated_full": "2026-12-19T00:47:02.083303",
+  "last_updated": "2026-12-19T17:59:45.368710",
+  "last_updated_full": "2026-12-19T17:59:45.126730",
   "indicators": [
     {
       "name": "VIX Fear Index",
@@ -51,28 +51,28 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 1.4263640834748061,
+      "value": 1.403000710712088,
       "status": "green",
       "score": 0,
       "message": "\u00d8 +1.4% \u2014 S&P: +1.4% | Nasdaq: +1.5% | Dow: +1.3%"
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": 0.7324218422066524,
+      "value": 0.9518027493371266,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +0.7% \u2014 ASX 200: +0.7%"
+      "message": "\u00d8 +1.0% \u2014 Hang Seng: +0.6% | ASX 200: +0.7% | FTSE 100: +0.8%"
     },
     {
       "name": "Buffett Indicator",
-      "value": 217.5672170742054,
+      "value": 220.6424719666079,
       "status": "red",
       "score": 2,
-      "message": "218% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
+      "message": "221% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 87.04039764404297,
+      "value": 87.04000091552734,
       "status": "green",
       "score": 0,
       "message": "MOVE=87.0 \u2014 Bond market calm"
@@ -86,18 +86,13 @@
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.7486929611185297,
+      "value": 0.7544052575977391,
       "status": "green",
       "score": 0,
-      "message": "Vol=50M (0.7x avg) \u2014 Normal | SQQQ -4.6%"
+      "message": "Vol=51M (0.8x avg) \u2014 Normal | SQQQ -4.6%"
     }
   ],
   "history": [
-    {
-      "time": "08:39",
-      "score": 8,
-      "status": "red"
-    },
     {
       "time": "20:13",
       "score": 9,
@@ -190,6 +185,11 @@
     },
     {
       "time": "00:47",
+      "score": 5,
+      "status": "yellow"
+    },
+    {
+      "time": "17:59",
       "score": 5,
       "status": "yellow"
     }
