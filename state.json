@@ -4,15 +4,15 @@
   "red_count": 1,
   "yellow_count": 3,
   "error_count": 1,
-  "last_updated": "2026-12-18T21:15:36.373305",
-  "last_updated_full": "2026-12-18T21:15:36.152039",
+  "last_updated": "2026-12-19T00:47:02.357267",
+  "last_updated_full": "2026-12-19T00:47:02.083303",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 17.219999313354492,
+      "value": 17.389999389648438,
       "status": "green",
       "score": 0,
-      "message": "VIX=17.2 \u2014 normal"
+      "message": "VIX=17.4 \u2014 normal"
     },
     {
       "name": "S&P 500",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Fear & Greed Index",
-      "value": 40.3428571428571,
+      "value": 40.4285714285714,
       "status": "green",
       "score": 0,
       "message": "F&G=40 (fear) (Stand: 2026-12-18, 7T-\u00d8)"
@@ -37,10 +37,10 @@
     },
     {
       "name": "Yield Curve (10Y-2Y)",
-      "value": 0.1900000000000004,
+      "value": 0.1800000000000006,
       "status": "yellow",
       "score": 1,
-      "message": "Spread=+0.19% \u2014 flache Kurve (10Y=4.90% / 2Y=4.71%)"
+      "message": "Spread=+0.18% \u2014 flache Kurve (10Y=4.99% / 2Y=4.81%)"
     },
     {
       "name": "Put/Call Ratio",
@@ -51,17 +51,17 @@
     },
     {
       "name": "E-Mini Futures",
-      "value": 1.5803058779011894,
+      "value": 1.4263640834748061,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +1.6% \u2014 S&P: +1.6% | Nasdaq: +1.7% | Dow: +1.4%"
+      "message": "\u00d8 +1.4% \u2014 S&P: +1.4% | Nasdaq: +1.5% | Dow: +1.3%"
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": 0.9703668865370074,
+      "value": 0.7324218422066524,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 +1.0% \u2014 ASX 200: +0.7% | FTSE 100: +0.8% | CAC 40: +1.0%"
+      "message": "\u00d8 +0.7% \u2014 ASX 200: +0.7%"
     },
     {
       "name": "Buffett Indicator",
@@ -72,32 +72,27 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 87.03890228271484,
+      "value": 87.04039764404297,
       "status": "green",
       "score": 0,
       "message": "MOVE=87.0 \u2014 Bond market calm"
     },
     {
       "name": "SKEW Index (Tail Risk)",
-      "value": 141.00999450683594,
+      "value": 147.38999938964844,
       "status": "yellow",
       "score": 1,
-      "message": "SKEW=141.0 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
+      "message": "SKEW=147.4 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.7414567392614598,
+      "value": 0.7486929611185297,
       "status": "green",
       "score": 0,
       "message": "Vol=50M (0.7x avg) \u2014 Normal | SQQQ -4.6%"
     }
   ],
   "history": [
-    {
-      "time": "14:21",
-      "score": 8,
-      "status": "red"
-    },
     {
       "time": "08:39",
       "score": 8,
@@ -190,6 +185,11 @@
     },
     {
       "time": "21:15",
+      "score": 5,
+      "status": "yellow"
+    },
+    {
+      "time": "00:47",
       "score": 5,
       "status": "yellow"
     }
