@@ -3,16 +3,16 @@
   "score": 6,
   "red_count": 2,
   "yellow_count": 2,
-  "error_count": 1,
-  "last_updated": "2026-12-24T22:57:45.296411",
-  "last_updated_full": "2026-12-24T22:57:44.960174",
+  "error_count": 2,
+  "last_updated": "2026-12-25T18:14:47.277081",
+  "last_updated_full": "2026-12-25T18:14:46.948961",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 14.819999694824219,
-      "status": "green",
+      "value": null,
+      "status": "error",
       "score": 0,
-      "message": "VIX=14.8 \u2014 normal"
+      "message": "Datenfehler: Keine VIX-Daten erhalten"
     },
     {
       "name": "S&P 500",
@@ -58,21 +58,21 @@
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": 0.5820486269824958,
+      "value": 0.5616997141352941,
       "status": "green",
       "score": 0,
       "message": "\u00d8 +0.6% \u2014 Euro Stoxx 50: +0.3% | FTSE 100: +0.3% | CAC 40: +0.3%"
     },
     {
       "name": "Buffett Indicator",
-      "value": 222.7346232919112,
+      "value": 224.27863353710254,
       "status": "red",
       "score": 2,
-      "message": "223% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
+      "message": "224% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 82.73310089111328,
+      "value": 82.7300033569336,
       "status": "green",
       "score": 0,
       "message": "MOVE=82.7 \u2014 Bond market calm"
@@ -86,18 +86,13 @@
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.3136571002308254,
+      "value": 0.31365787449503996,
       "status": "green",
       "score": 0,
       "message": "Vol=18M (0.3x avg) \u2014 Normal | SQQQ -1.4%"
     }
   ],
   "history": [
-    {
-      "time": "05:26",
-      "score": 9,
-      "status": "red"
-    },
     {
       "time": "09:22",
       "score": 9,
@@ -190,6 +185,11 @@
     },
     {
       "time": "22:57",
+      "score": 6,
+      "status": "red"
+    },
+    {
+      "time": "18:14",
       "score": 6,
       "status": "red"
     }
