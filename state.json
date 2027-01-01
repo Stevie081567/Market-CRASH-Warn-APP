@@ -3,16 +3,16 @@
   "score": 6,
   "red_count": 1,
   "yellow_count": 4,
-  "error_count": 2,
-  "last_updated": "2027-01-01T00:51:48.488909",
-  "last_updated_full": "2027-01-01T00:51:48.186583",
+  "error_count": 3,
+  "last_updated": "2027-01-01T19:22:32.522384",
+  "last_updated_full": "2027-01-01T19:22:32.337207",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 17.68000030517578,
-      "status": "green",
+      "value": null,
+      "status": "error",
       "score": 0,
-      "message": "VIX=17.7 \u2014 normal"
+      "message": "Datenfehler: Keine VIX-Daten erhalten"
     },
     {
       "name": "S&P 500",
@@ -23,10 +23,10 @@
     },
     {
       "name": "Fear & Greed Index",
-      "value": 40.7714285714286,
+      "value": 40.6857142857143,
       "status": "green",
       "score": 0,
-      "message": "F&G=41 (fear) (Stand: 2026-12-31, 7T-\u00d8)"
+      "message": "F&G=41 (fear) (Stand: 2027-01-01, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
@@ -58,21 +58,21 @@
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": -0.05395202464181771,
+      "value": -0.030381185052529364,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 -0.1% \u2014 ASX 200: -0.9% | Euro Stoxx 50: -0.2% | DAX: +0.3%"
+      "message": "\u00d8 -0.0% \u2014 ASX 200: -0.9% | CAC 40: -0.3% | Euro Stoxx 50: -0.2%"
     },
     {
       "name": "Buffett Indicator",
-      "value": 221.19992157175474,
+      "value": 219.25774743719012,
       "status": "red",
       "score": 2,
-      "message": "221% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
+      "message": "219% \ud83d\udd34 \u2014 stark \u00fcberbewertet (Schwelle: 180.0%)"
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 100.29389953613281,
+      "value": 100.29000091552734,
       "status": "yellow",
       "score": 1,
       "message": "MOVE=100.3 \ud83d\udfe1 \u2014 Elevated bond volatility (threshold: 100.0)"
@@ -86,18 +86,13 @@
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.7753369143641936,
+      "value": 0.7771770287402754,
       "status": "green",
       "score": 0,
       "message": "Vol=40M (0.8x avg) \u2014 Normal | SQQQ +3.3%"
     }
   ],
   "history": [
-    {
-      "time": "00:47",
-      "score": 5,
-      "status": "yellow"
-    },
     {
       "time": "17:59",
       "score": 5,
@@ -190,6 +185,11 @@
     },
     {
       "time": "00:51",
+      "score": 6,
+      "status": "red"
+    },
+    {
+      "time": "19:22",
       "score": 6,
       "status": "red"
     }
