@@ -4,43 +4,43 @@
   "red_count": 1,
   "yellow_count": 4,
   "error_count": 2,
-  "last_updated": "2026-12-31T19:26:20.943588",
-  "last_updated_full": "2026-12-31T19:26:20.625361",
+  "last_updated": "2027-01-01T00:51:48.488909",
+  "last_updated_full": "2027-01-01T00:51:48.186583",
   "indicators": [
     {
       "name": "VIX Fear Index",
-      "value": 18.40999984741211,
+      "value": 17.68000030517578,
       "status": "green",
       "score": 0,
-      "message": "VIX=18.4 \u2014 normal"
+      "message": "VIX=17.7 \u2014 normal"
     },
     {
       "name": "S&P 500",
-      "value": 7243.72998046875,
+      "value": 7266.93017578125,
       "status": "yellow",
       "score": 1,
-      "message": "SPX=7244 | Intraday -1.0% | ATH-Abstand -7.7% \ud83d\udfe1"
+      "message": "SPX=7267 | Intraday -0.6% | ATH-Abstand -7.4% \ud83d\udfe1"
     },
     {
       "name": "Fear & Greed Index",
-      "value": 40.2,
+      "value": 40.7714285714286,
       "status": "green",
       "score": 0,
-      "message": "F&G=40 (fear) (Stand: 2026-12-31, 7T-\u00d8)"
+      "message": "F&G=41 (fear) (Stand: 2026-12-31, 7T-\u00d8)"
     },
     {
       "name": "VVIX (Vol of VIX)",
-      "value": 88.72000122070312,
+      "value": 88.58999633789062,
       "status": "green",
       "score": 0,
-      "message": "VVIX=88.7 \u2014 Normal vol regime"
+      "message": "VVIX=88.6 \u2014 Normal vol regime"
     },
     {
       "name": "Yield Curve (10Y-2Y)",
-      "value": 0.22000000000000064,
+      "value": 0.22999999999999954,
       "status": "yellow",
       "score": 1,
-      "message": "Spread=+0.22% \u2014 flache Kurve (10Y=5.07% / 2Y=4.85%)"
+      "message": "Spread=+0.23% \u2014 flache Kurve (10Y=5.06% / 2Y=4.83%)"
     },
     {
       "name": "Put/Call Ratio",
@@ -58,10 +58,10 @@
     },
     {
       "name": "Globale M\u00e4rkte",
-      "value": -0.07188974075822314,
+      "value": -0.05395202464181771,
       "status": "green",
       "score": 0,
-      "message": "\u00d8 -0.1% \u2014 ASX 200: -0.9% | CAC 40: -0.3% | Euro Stoxx 50: -0.2%"
+      "message": "\u00d8 -0.1% \u2014 ASX 200: -0.9% | Euro Stoxx 50: -0.2% | DAX: +0.3%"
     },
     {
       "name": "Buffett Indicator",
@@ -72,32 +72,27 @@
     },
     {
       "name": "MOVE Index (Bond Vol)",
-      "value": 100.32050323486328,
+      "value": 100.29389953613281,
       "status": "yellow",
       "score": 1,
       "message": "MOVE=100.3 \ud83d\udfe1 \u2014 Elevated bond volatility (threshold: 100.0)"
     },
     {
       "name": "SKEW Index (Tail Risk)",
-      "value": 149.13999938964844,
+      "value": 148.1999969482422,
       "status": "yellow",
       "score": 1,
-      "message": "SKEW=149.1 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
+      "message": "SKEW=148.2 \ud83d\udfe1 \u2014 Elevated tail risk (threshold: 140.0)"
     },
     {
       "name": "SQQQ Volume Spike",
-      "value": 0.6081489310807563,
+      "value": 0.7753369143641936,
       "status": "green",
       "score": 0,
-      "message": "Vol=31M (0.6x avg) \u2014 Normal | SQQQ +4.4%"
+      "message": "Vol=40M (0.8x avg) \u2014 Normal | SQQQ +3.3%"
     }
   ],
   "history": [
-    {
-      "time": "21:15",
-      "score": 5,
-      "status": "yellow"
-    },
     {
       "time": "00:47",
       "score": 5,
@@ -190,6 +185,11 @@
     },
     {
       "time": "19:26",
+      "score": 6,
+      "status": "red"
+    },
+    {
+      "time": "00:51",
       "score": 6,
       "status": "red"
     }
