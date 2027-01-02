@@ -4,8 +4,8 @@
   "red_count": 1,
   "yellow_count": 4,
   "error_count": 3,
-  "last_updated": "2027-01-01T19:22:32.522384",
-  "last_updated_full": "2027-01-01T19:22:32.337207",
+  "last_updated": "2027-01-02T00:51:35.078871",
+  "last_updated_full": "2027-01-02T00:51:34.764254",
   "indicators": [
     {
       "name": "VIX Fear Index",
@@ -93,11 +93,6 @@
     }
   ],
   "history": [
-    {
-      "time": "17:59",
-      "score": 5,
-      "status": "yellow"
-    },
     {
       "time": "20:43",
       "score": 5,
@@ -190,6 +185,11 @@
     },
     {
       "time": "19:22",
+      "score": 6,
+      "status": "red"
+    },
+    {
+      "time": "00:51",
       "score": 6,
       "status": "red"
     }
